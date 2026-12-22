@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Copyright (c) 2026. Volodymyr Hryvinskyi. All rights reserved.
+ * Author: Volodymyr Hryvinskyi <volodymyr@hryvinskyi.com>
+ * GitHub: https://github.com/hryvinskyi
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <!-- The note under the menu's own setting, naming the module that is asked -->
+        <section id="hryvinskyi_mega_menu">
+            <group id="clicks">
+                <field id="consent" translate="label comment">
+                    <comment>Asks the Cookie Consent module. Numbers are then lower than what happened. Without that module every click is counted.</comment>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>
